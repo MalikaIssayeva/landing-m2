@@ -1,0 +1,429 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="styles/style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/normalize/8.0.1/normalize.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600&display=swap" rel="stylesheet">
+    <title>landing-m2</title>
+</head>
+<body>
+    <header id="header" class="header">
+        <div class="container">
+            <div class="header__logo">
+                <img class="logo__symbol" src="../images/header/logo.svg" alt="logo symbol">
+                <a href="/" class="logo__text">Applet</a>
+            </div>
+            <nav class="header__nav">
+                <input type="checkbox" id="menu-toggle" class="menu-toggle">
+                <label for="menu-toggle" class="burger-icon">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </label>
+                <ul class="header__list">
+                    <li class="header__item"><a href="#about" class="header__link">About</a></li>
+                    <li class="header__item"><a href="#projects" class="header__link">Projects</a></li>
+                    <li class="header__item"><a href="#faq" class="header__link">FAQ</a></li>
+                    <li class="header__item"><a href="#contacts" class="header__link">Contacts</a></li>
+                </ul>
+                <label class="theme__toggle">
+                    <input type="checkbox" id="theme-toggle">
+                    <span class="slider"></span>
+                    <span class="header__icon light">
+                        <img src="../images/header/sunny_outline.svg" alt="Light Mode Icon">
+                    </span>
+                    <span class="header__icon dark">
+                        <img src="../images/header/moon_outline.svg" alt="Dark Mode Icon">
+                    </span>
+                </label>
+            </nav>
+        </div>
+    </header>
+    <main>
+        <section id="hero" class="hero">
+            <div class="hero__container">
+                <div class="hero__content">
+                    <div class="header__support">
+                        <div class="heading__text">
+                            <span>Custom Digital Solutions <br> for Ambitious Brands</span>
+                        </div>
+                        <article class="supporting__text">
+                            <p>Tailoring approaches to unique needs, transforming ideas into exceptional digital experiences.</p>
+                        </article>
+                    </div>
+                    <div class="action__buttons">
+                        <button id="contact__us__button"><span class="contact__us">Contact Us</span></button>
+                        <button id="projects__button"><span class="projects">Projects</span></button>
+                    </div>
+                </div>
+                <img class="hero__image" src="../images/hero__section/hero.png" alt="Img1">
+            </div>
+        </section>
+
+        <section id="about" class="features__section">
+
+            <div class="features__header__container">
+                <div class="features__header__content">
+                    <div class="features__header__support">
+                        <div class="features__heading__subheading">
+                            <span class="subheading">Who we are</span>
+                            <span class="heading">Our Guiding Principles</span>
+                        </div>
+                        <span class="features__supporting__text">We focus on what truly matters. Whether shaping workflows, making key decisions, or growing our team, these principles define everything we do.</span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="features__container">
+                <div class="features__content">
+                    <div class="features__text">
+                        <img class="icon" src="../images/features__section/face.svg" alt="Empower Our Team">
+                        <div class="text__content">
+                            <span class="txt">Empower Our Team</span>
+                            <p>Recognize what drives our people. Provide the tools and support they need to thrive.</p>
+                        </div>
+                    </div>
+            
+                    <div class="features__text">
+                        <img class="icon" src="../images/features__section/heart.svg" alt="Support and Elevate Each Other">
+                        <div class="text__content">
+                            <span class="txt">Support and Elevate Each Other</span>
+                            <p>Collaboration over competition. Growth comes from honesty, respect, and shared success.</p>
+                        </div>                
+                    </div>
+            
+                    <div class="features__text">
+                        <img class="icon" src="../images/features__section/sparkle.svg" alt="Take Pride in Excellence">
+                        <div class="text__content">
+                            <span class="txt">Take Pride in Excellence</span>
+                            <p>Commit to quality in every project. Deliver nothing but the best—every time.</p>
+                        </div>
+                    </div>
+            
+                    <div class="features__text">
+                        <img class="icon" src="../images/features__section/message__smile.svg" alt="Put Customers First">
+                        <div class="text__content">
+                            <span class="txt">Put Customers First</span>
+                            <p>Listen, understand, and exceed expectations. Their success is our success.</p>
+                        </div>
+                    </div>
+            
+                    <div class="features__text">
+                        <img class="icon" src="../images/features__section/flag.svg" alt="Challenge the Impossible">
+                        <div class="text__content">
+                            <span class="txt">Challenge the Impossible</span>
+                            <p>Embrace complexity. Seek innovation. Boldly ask “What if?” and turn it into “Why not?”</p>
+                        </div>
+                    </div>
+            
+                    <div class="features__text">
+                        <img class="icon" src="../images/features__section/target.svg" alt="Master the Details">
+                        <div class="text__content">
+                            <span class="txt">Master the Details</span>
+                            <p>Excellence is in the little things. Every detail counts in building something remarkable.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+        </section>    
+
+        <section id="testimonial__section" class="testimonial__section">
+            <div class="testimonial__section__container">
+                <div class="testimonial__section__content">
+                    <div class="test__content">
+                        <div class="quote__attribution">
+                            <div class="quote__stars">
+                                <div class="stars">
+                                    <img class="testimonial__image__star" src="../images/testimonial__section/star.svg" alt="star">
+                                    <img class="testimonial__image__star" src="../images/testimonial__section/star.svg" alt="star">
+                                    <img class="testimonial__image__star" src="../images/testimonial__section/star.svg" alt="star">
+                                    <img class="testimonial__image__star" src="../images/testimonial__section/star.svg" alt="star">
+                                    <img class="testimonial__image__star" src="../images/testimonial__section/star.svg" alt="star">
+                                </div>
+                                <span class="quote">Incredible attention to detail and professionalism. Our website turned out better than we imagined!</span>
+                            </div>
+                            <div class="text__and__supporting">
+                                <span class="name">— Hana Saito</span>
+                                <p>Marketing Director, BrightWave</p>
+                            </div>
+                            <div class="pagination__dot">
+                                <span class="dot__one"></span>
+                                <span class="dot__two"></span>
+                                <span class="dot__three"></span>
+                            </div>
+                        </div>
+                    </div>
+                    <img class="testimonial__image__girl" src="../images/testimonial__section/girl.jpeg" alt="girl">
+                </div>
+            </div>
+        </section>
+
+        <section id="projects" class="blog__section">
+
+            <div class="blog__header__container">
+                <div class="blog__header__content">
+                    <div class="blog__text">
+                        <div class="blog__heading__subheading">
+                            <span class="blog__subheading">Latest projects</span>
+                            <span class="blog__heading">Innovations we're proud of</span>
+                        </div>
+                        <p>Explore our portfolio of innovative, tailored solutions delivering exceptional results for our clients.</p>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="blog__container">
+                <div class="blog__content">
+                    <div class="post__card__one">
+                        <img class="postcard__image__one" src="../images/blog__section/postcard1.png" alt="post card image one">
+                        <div class="postcard__content">
+                            <div class="postcard__heading__subheading">
+                                <span class="postcard__subheading">Website</span>
+                                <div class="postcard__heading__text">
+                                    <label class="postcard__heading__icon">
+                                        <span class="one__heading">E-commerce Revolution</span>
+                                        <span class="icon__wrap light-arrow">
+                                            <img class="icon light-arrow" src="../images/blog__section/arrow__light.svg" alt="arrow light theme">
+                                        </span>
+                                        <span class="icon__wrap dark-arrow">
+                                            <img class="icon dark-arrow" src="../images/blog__section/arrow__dark.svg" alt="arrow dark theme">
+                                        </span>
+                                    </label>
+                                    <span class="one__text">E-commerce Revolution: Built a dynamic store with seamless payments and recommendations.</span>
+                                </div>
+                            </div>
+                            <div class="avatar__label__group1">
+                                <div class="avatar__txt1">
+                                    <span class="first__txt">6 weeks | Next.js | Stripe API</span>
+                                    <span class="first__date">18 Jan 2024</span>
+                                </div>
+
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="post__card__two">
+                        <img class="postcard__image__two" src="../images/blog__section/postcard2.png" alt="post card image two">
+                        <div class="postcard__content">
+                            <div class="postcard__heading__subheading">
+                                <span class="postcard__subheading">Application</span>
+                                <div class="postcard__heading__text">
+                                    <label class="postcard__heading__icon">
+                                        <span class="one__heading">EduLearn</span>
+                                        <span class="icon__wrap light-arrow">
+                                            <img class="icon light-arrow" src="../images/blog__section/arrow__light.svg" alt="arrow light theme">
+                                        </span>
+                                        <span class="icon__wrap dark-arrow">
+                                            <img class="icon dark-arrow" src="../images/blog__section/arrow__dark.svg" alt="arrow dark theme">
+                                        </span>
+                                    </label>
+                                    <span class="one__text">Designed an e-learning platform featuring video lessons, quizzes, and progress tracking.</span>
+                                </div>
+                            </div>
+                            <div class="avatar__label__group2">
+                                <div class="avatar__txt2">
+                                    <span class="second__txt">8 months | React Native | AWS</span>
+                                    <span class="second__date">15 Jan 2025</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="post__card__three">
+                        <img class="postcard__image__three" src="../images/blog__section/postcard3.jpg" alt="post card image three">
+                        <div class="postcard__content">
+                            <div class="postcard__heading__subheading">
+                                <span class="postcard__subheading">Website</span>
+                                <div class="postcard__heading__text">
+                                    <label class="postcard__heading__icon">
+                                        <span class="one__heading">Urban Ride Hub</span>
+                                        <span class="icon__wrap light-arrow">
+                                            <img class="icon light-arrow" src="../images/blog__section/arrow__light.svg" alt="arrow light theme">
+                                        </span>
+                                        <span class="icon__wrap dark-arrow">
+                                            <img class="icon dark-arrow" src="../images/blog__section/arrow__dark.svg" alt="arrow dark theme">
+                                        </span>
+                                    </label>
+                                    <span class="one__text">Created a bike rental site with real-time availability, routes, and membership management.</span>
+                                </div>
+                            </div>
+                            <div class="avatar__label__group3">
+                                <div class="avatar__txt3">
+                                    <span class="third__txt">3 weeks | Angular | Google Maps API</span>
+                                    <span class="third__date">20 Apr 2022</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="blog__actions">
+                    <button id="view__all__projects" onclick="window.location.href='blog.html'">
+                        <span class="view__btn__txt">View all projects</span>
+                    </button>
+                </div>                
+            </div>
+        </section>
+
+        <section id="faq" class="faq__section">
+            <div class="faq__header__container">
+                <div class="faq__header__content">
+                    <div class="faq__heading__text">
+                        <span class="faq__heading">Frequently asked questions</span>
+                        <span class="faq__text">Answers to the most common questions about our services and processes.</span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="faq__container">
+                <div class="faq__content">
+                    <div class="faq__item__first">
+                        <div class="item__content1">
+                            <div class="item__text__support1">
+                                <span class="item__text">Do you develop both websites and mobile apps?</span>
+                                <span class="item__support__text">Yes, we specialize in developing both websites and 
+                                mobile applications. Our team ensures that each 
+                                project is tailored to meet your business goals, whet-
+                                her it’s a website, a web application, or a mobile app 
+                                for iOS and Android.</span>
+                            </div>
+                            <img class="faq__icon" src="../images/faq__section/minus__circle.svg" alt="minus-circle">
+                        </div>
+                    </div>
+                    <div class="faq__item">
+                        <div class="item__content">
+                            <div class="item__text__support">
+                                <span class="item__text">How long does it take to develop a project?</span>
+                            </div>
+                            <img class="faq__icon" src="../images/faq__section/minus__circle.svg" alt="minus-circle">
+                        </div>
+                    </div>
+                    <div class="faq__item">
+                        <div class="item__content">
+                            <div class="item__text__support">
+                                <span class="item__text">What technologies do you use?</span>
+                            </div>
+                            <img class="faq__icon" src="../images/faq__section/minus__circle.svg" alt="minus-circle">
+                        </div>
+                    </div>
+                    <div class="faq__item">
+                        <div class="item__content">
+                            <div class="item__text__support">
+                                <span class="item__text">Can you redesign an existing website or app?</span>
+                            </div>
+                            <img class="faq__icon" src="../images/faq__section/minus__circle.svg" alt="minus-circle">
+                        </div>
+                    </div>
+                    <div class="faq__item">
+                        <div class="item__content">
+                            <div class="item__text__support">
+                                <span class="item__text">Do you provide post-launch support?</span>
+                            </div>
+                            <img class="faq__icon" src="../images/faq__section/minus__circle.svg" alt="minus-circle">
+                        </div>
+                    </div>
+                    <div class="faq__item">
+                        <div class="item__content">
+                            <div class="item__text__support">
+                                <span class="item__text">How do I get a quote for my project?</span>
+                            </div>
+                            <img class="faq__icon" src="../images/faq__section/minus__circle.svg" alt="minus-circle">
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+        
+        <section id="contacts" class="contact__section">
+            <div class="contact__header__container">
+                <div class="contact__header__content">
+                    <div class="contact__heading__support">
+                        <div class="contact__heading__subheading">
+                            <span class="contact__subheading">Contact us</span>
+                            <span class="contact__heading">Let’s build something great together</span>
+                        </div>
+                        <span class="contact__supporting__text">Have a project in mind? Reach out, and let’s bring your ideas to life.</span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="contact__container">
+                <div class="contact__content">
+                    <div class="contact__content__text">
+                        <img class="contact__icon" src="../images/contact__section/marker__pin.svg" alt="marker pin">
+                        <div class="contact__text__content2">
+                            <div class="contact__text">
+                                <span class="contact__txt">Visit us</span>
+                                <span class="contact__support__txt">Visit our office HQ.</span>
+                            </div>
+                            <a href="https://www.google.com/maps?q=123+Innovation+Street,+San+Francisco,+CA+94105" 
+                               target="_blank" rel="noopener noreferrer" class="contact__btn">
+                                <span class="contact__btn__txt3">123 Innovation Street, San Francisco, CA 94105</span>
+                            </a>
+                        </div>
+                    </div>
+                    
+                    <div class="contact__content__text">
+                        <img class="contact__icon" src="../images/contact__section/smile.svg" alt="smile message">
+                        <div class="contact__text__content">
+                            <div class="contact__text">
+                                <span class="contact__txt">Email us</span>
+                                <span class="contact__support__txt">For inquiries, contact us.</span>
+                            </div>
+                            <a href="mailto:info@applet.com" class="contact__btn">
+                                <span class="contact__btn__txt1">info@applet.com</span>
+                            </a>
+                        </div>
+                    </div>
+                    
+                    <div class="contact__content__text">
+                        <img class="contact__icon" src="../images/contact__section/message.svg" alt="message">
+                        <div class="contact__text__content">
+                            <div class="contact__text">
+                                <span class="contact__txt">Chat with us</span>
+                                <span class="contact__support__txt">Get quick replies.</span>
+                            </div>
+                            <a href="mailto:support@applet.com" class="contact__btn">
+                                <span class="contact__btn__txt2">support@applet.com</span>
+                            </a>
+                        </div>
+                    </div>
+                    
+                    <div class="contact__content__text">
+                        <img class="contact__icon" src="../images/contact__section/phone.svg" alt="phone message">
+                        <div class="contact__text__content">
+                            <div class="contact__text">
+                                <span class="contact__txt">Call us</span>
+                                <span class="contact__support__txt">Mon–Fri, 9 AM – 6 PM.</span>
+                            </div>
+                            <a href="tel:+14151234567" class="contact__btn">
+                                <span class="contact__btn__txt4">+1 (415) 123-4567</span>
+                            </a>
+                        </div>
+                    </div>
+                    
+                </div>
+            </div>
+        </section>
+    </main>
+    <footer id="footer" class="footer">
+        <div class="footer__container">
+            <div class="footer__content">
+                <p>© 2025 Applet. All rights reserved.</p>
+                <div class="social__icons">
+                    <img class="social__icon" src="../images/footer/x.svg" alt="x">
+                    <img class="social__icon" src="../images/footer/linkedin.svg" alt="linkedin">
+                    <img class="social__icon" src="../images/footer/facebook.svg" alt="facebook">
+                    <img class="social__icon" src="../images/footer/github.svg" alt="github">
+                </div>
+            </div>
+        </div>
+    </footer>
+</body>
+</html>
+
+
+
