@@ -957,6 +957,25 @@ body {
     height: 28px;
 }
 
+.light-arrow,
+.dark-arrow {
+    width: 24px;
+    height: 28px;
+    transition: opacity 0.3s ease-in-out;
+}
+
+.dark-arrow {
+    display: none;
+}
+
+:root:has(#theme-toggle:checked) .dark-arrow {
+    display: flex;
+}
+
+:root:has(#theme-toggle:checked) .light-arrow {
+    display: none;
+}
+
 .one__text {
     width: 384px;
     height: 48px;
