@@ -22,9 +22,18 @@
                     <li class="header__item"><a href="#faq" class="header__link">FAQ</a></li>
                     <li class="header__item"><a href="#contacts" class="header__link">Contacts</a></li>
                 </ul>
-                <button class="theme__toggle" aria-label="Toggle Light Mode">
-                    <img class="header__icon" src="../images/header/sunny_outline.svg" alt="Light Mode Icon">
-                </button>
+                <header>
+                    <label class="theme__toggle">
+                        <input type="checkbox" id="theme-toggle">
+                        <span class="slider"></span>
+                        <span class="header__icon light">
+                            <img src="../images/header/sunny_outline.svg" alt="Light Mode Icon">
+                        </span>
+                        <span class="header__icon dark">
+                            <img src="../images/header/moon_outline.svg" alt="Dark Mode Icon">
+                        </span>
+                    </label>
+                </header>                
             </nav>
         </div>
     </header>
