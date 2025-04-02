@@ -2713,12 +2713,15 @@ body {
         height: auto;
     }
 
-    /* Footer */
     .footer {
-        width: 100%;
-        height: auto;
-        padding: 32px 0 24px;
-        gap: 32px;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        padding: 48px 0px;
+        gap: 48px;
+        width: 375px;
+        height: 200px;
+        box-sizing: border-box;
     }
 
     .footer__container {
