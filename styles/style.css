@@ -1034,7 +1034,7 @@ body {
     font-weight: 600;
     font-size: 14px;
     line-height: 20px;
-    color: var(--text-color);
+    color: var(--supporting-text);
 }
 
 .first__date {
@@ -1056,7 +1056,7 @@ body {
     font-weight: 600;
     font-size: 14px;
     line-height: 20px;
-    color: var(--text-color);
+    color: var(--supporting-text);
 }
 
 .second__date {
@@ -1078,7 +1078,7 @@ body {
     font-weight: 600;
     font-size: 14px;
     line-height: 20px;
-    color: var(--text-color);
+    color: var(--supporting-text);
     text-align: center;
     white-space: nowrap;
 }
