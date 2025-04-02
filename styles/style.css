@@ -1735,9 +1735,24 @@ body {
         position: relative;
         width: 375px;
         height: 7432px;
-        background: #FFFFFF;
+    }
+
+    .header {
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+        padding: 0px;
+        position: absolute;
+        height: 72px;
+        left: 0px;
+        right: 0px;
+        top: 0px;
     }
 
     
 }
-  
+
+
+
+

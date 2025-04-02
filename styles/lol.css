@@ -1,0 +1,64 @@
+  /* Dropdown header navigation */
+  width: 375px;
+  height: 72px;
+  
+  
+  /* Header */
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  padding: 0px;
+  position: absolute;
+  height: 72px;
+  left: 0px;
+  right: 0px;
+  top: 0px;
+  
+  /* Container */
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+  align-items: center;
+  padding: 0px 12px 0px 16px;
+  width: 375px;
+  height: 40px;
+  
+  /* Logo */
+  margin: 0 auto;
+  width: 124px;
+  height: 24px;
+  
+  
+  
+  /* Applet */
+  position: absolute;
+  width: 82px;
+  height: 24px;
+  left: 58px;
+  top: 8px;
+  font-family: 'Inter';
+  font-style: normal;
+  font-weight: 600;
+  font-size: 20px;
+  line-height: 24px;
+  
+  
+  /* _Nav menu button */
+  display: flex;
+  flex-direction: row;
+  justify-content: center;
+  align-items: center;
+  padding: 8px;
+  gap: 8px;
+  margin: 0 auto;
+  width: 40px;
+  height: 40px;
+  border-radius: 8px;
+  
+  
+  /* menu-01 */
+  
+  width: 24px;
+  height: 24px;
+  
