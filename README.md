@@ -60,8 +60,3 @@ The theme switcher is implemented using only HTML & CSS.
 - ✅ **Tested on Chrome, Firefox, Safari, and Edge**  
 - ✅ **Hover effects disabled on mobile for better UX**  
 ---
-
-Enjoy coding! 🚀
-```
-
-Feel free to modify it based on your project details! 🚀
